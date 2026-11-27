@@ -1,6 +1,6 @@
 # Playwright E2E Framework
 
-[![Playwright Tests](https://github.com/3mmario/playwright-e2e-framework/actions/workflows/playwright.yml/badge.svg)](https://github.com/3mmario/playwright-e2e-framework/actions/workflows/playwright.yml)
+[![Playwright Tests](https://github.com/ammaralkhatib-qa/playwright-e2e-framework/actions/workflows/playwright.yml/badge.svg)](https://github.com/ammaralkhatib-qa/playwright-e2e-framework/actions/workflows/playwright.yml)
 ![Playwright](https://img.shields.io/badge/Playwright-1.65-2EAD33?logo=playwright)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
