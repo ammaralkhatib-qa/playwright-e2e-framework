@@ -1,0 +1,39 @@
+{
+  "name": "playwright-e2e-framework",
+  "version": "1.0.0",
+  "description": "Production-style Playwright + TypeScript framework: UI (Page Object Model), API (schema-validated) and accessibility tests, with CI on three browsers.",
+  "license": "MIT",
+  "author": "Ammar Alkhatib",
+  "private": true,
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "playwright test --project=api --project=chromium",
+    "test:all-browsers": "playwright test",
+    "test:smoke": "playwright test --project=api --project=chromium --grep @smoke",
+    "test:regression": "playwright test --project=api --project=chromium --grep @regression",
+    "test:ui": "playwright test --project=chromium tests/ui",
+    "test:api": "playwright test --project=api",
+    "test:a11y": "playwright test --project=chromium tests/a11y",
+    "report": "playwright show-report",
+    "report:screenshot": "node scripts/capture-report-screenshot.mjs",
+    "lint": "eslint . && prettier --check .",
+    "format": "prettier --write .",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11",
+    "eslint": "^10.15.0",
+    "eslint-config-prettier": "^10.1.9",
+    "eslint-plugin-playwright": "^2.12.2",
+    "prettier": "^3.10.1",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.74.0",
+    "zod": "^4.6.7"
+  }
+}
